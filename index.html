@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CUERO & CO. | Billeteras & Marroquinería Fina</title>
+    <!-- Fuentes e Iconos -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- BARRA DE ANUNCIOS -->
+    <div class="top-bar">
+        <p><i class="fa-solid fa-truck-fast"></i> Envío Express Gratis en compras superiores a $80 | Usar código: <span>ELEGANCIA20</span></p>
+    </div>
+
+    <!-- HEADER DE NAVEGACIÓN -->
+    <header id="header">
+        <div class="container header-content">
+            <a href="#" class="logo">CUEROS<span>LUPE.</span></a>
+            
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="active">Inicio</a></li>
+                    <li><a href="#colecciones">Colecciones</a></li>
+                    <li><a href="#productos">Tienda</a></li>
+                    <li><a href="#artesania">Artesanía</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="action-btn" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="action-btn cart-trigger" id="cart-btn" aria-label="Carrito">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Menú"><i class="fa-solid fa-bars-staggered"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=1800&q=80');"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-text">
+                <span class="badge">COLECCIÓN 2026</span>
+                <h1>Maestría en Cuero Genuino</h1>
+                <p>Billeteras, tarjeteros y accesorios diseñados con precisión artesanal para perdurar en el tiempo.</p>
+                <div class="hero-buttons">
+                    <a href="#productos" class="btn btn-primary">Explorar Colección <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#artesania" class="btn btn-glass"><i class="fa-solid fa-play"></i> Ver Proceso</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARCAS Y GARANTÍA -->
+    <section class="trust-bar">
+        <div class="container trust-grid">
+            <div class="trust-item">
+                <i class="fa-solid fa-gem"></i>
+                <div>
+                    <h4>Cuero Top Grain</h4>
+                    <p>100% Piel seleccionada</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <i class="fa-solid fa-shield-halved"></i>
+                <div>
+                    <h4>Protección RFID</h4>
+                    <p>Bloqueo contra clonación</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <i class="fa-solid fa-award"></i>
+                <div>
+                    <h4>Garantía de por Vida</h4>
+                    <p>En costuras y acabados</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <i class="fa-solid fa-rotate-left"></i>
+                <div>
+                    <h4>Devolución Gratis</h4>
+                    <p>Hasta 30 días hábiles</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORÍAS DE Lujo -->
+    <section id="colecciones" class="section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">NUESTROS LÍNEAS</span>
+                <h2>Diseñado para cada estilo</h2>
+            </div>
+            <div class="categories-grid">
+                <div class="cat-card cat-big">
+                    <img src="images/azul.jpg.jpg" alt="Billeteras Tradicionales">
+                    <div class="cat-content">
+                        <h3>Billeteras Bifold</h3>
+                        <p>El clásico atemporal optimizado para espacio</p>
+                        <a href="#productos" class="cat-link">Comprar Ahora <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+                <div class="cat-card">
+                    <img src="images/cafe.jpg.jpg"Tarjeteros Minimalistas">
+                    <div class="cat-content">
+                        <h3>Tarjeteros Slim</h3>
+                        <p>Ultradelgados con expulsión rápida</p>
+                        <a href="#productos" class="cat-link">Explorar <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+                <div class="cat-card">
+                    <img src="images/rojo (1).jpg" alt="Billeteras Ejecutivas">
+                    <div class="cat-content">
+                        <h3>Billeteras Largas</h3>
+                        <p>Elegancia para documentos y pasaportes</p>
+                        <a href="#productos" class="cat-link">Explorar <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATÁLOGO INTERACTIVO CON FILTROS -->
+    <section id="productos" class="section bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">TIENDA EN LÍNEA</span>
+                <h2>Productos Destacados</h2>
+            </div>
+
+            <!-- FILTROS JS -->
+            <div class="filter-wrapper">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="bifold">Bifold</button>
+                <button class="filter-btn" data-filter="tarjetero">Tarjeteros</button>
+                <button class="filter-btn" data-filter="bolsos">Bolsos & Mochilas</button>
+            </div>
+
+            <!-- GRID DE PRODUCTOS -->
+            <div class="products-grid" id="products-container">
+                <!-- Los productos se inyectan dinámicamente con JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- BANNER DE PERSONALIZACIÓN / CRAFT -->
+    <section id="artesania" class="craft-banner">
+        <div class="container craft-grid">
+            <div class="craft-img">
+                <img src="images/negra.jpg" alt="Grabado en cuero">
+            </div>
+            <div class="craft-text">
+                <span class="sub-title light">GRABADO EN FUEGO</span>
+                <h2>Hazlo Único con tus Iniciales</h2>
+                <p>Personalizamos tu billetera o accesorio de cuero mediante técnicas tradicionales de estampado térmico. El regalo perfecto para cualquier ocasión.</p>
+                <ul class="craft-list">
+                    <li><i class="fa-solid fa-check"></i> Elección de tipografía clásica o moderna</li>
+                    <li><i class="fa-solid fa-check"></i> Acabado en oro, plata o bajorrelieve al natural</li>
+                    <li><i class="fa-solid fa-check"></i> Entrega en empaque de regalo de lujo</li>
+                </ul>
+                <a href="#contacto" class="btn btn-accent">Solicitar Personalización</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARRITO DE COMPRAS SLIDE-OVER -->
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3>Tu Carrito (<span id="drawer-count">0</span>)</h3>
+            <button class="close-cart" id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-body" id="cart-items">
+            <!-- Items agregados en JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>Subtotal:</span>
+                <span class="total-price" id="cart-total">$0.00</span>
+            </div>
+            <p class="shipping-info">Impuestos y envíos calculados en el checkout.</p>
+            <button class="btn btn-primary btn-block">Procesar Compra <i class="fa-solid fa-lock"></i></button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- MODAL DE VISTA RÁPIDA -->
+    <div class="modal" id="quick-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body" id="modal-body">
+                <!-- Se llena dinámicamente -->
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+        <div class="container footer-top">
+            <div class="footer-brand">
+                <a href="#" class="logo">CUERO<span>&CO.</span></a>
+                <p>Marroquinería de lujo concebida para durar. Diseños contemporáneos con tradición artesanal.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#colecciones">Colecciones</a></li>
+                    <li><a href="#productos">Tienda</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Soporte</h4>
+                <ul>
+                    <li><a href="#">Preguntas Frecuentes</a></li>
+                    <li><a href="#">Envíos y Devoluciones</a></li>
+                    <li><a href="#">Cuidado del Cuero</a></li>
+                    <li><a href="#">Garantía</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Boletín VIP</h4>
+                <p>Recibe un 15% OFF en tu primera compra y lanzamientos exclusivos.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('¡Gracias por suscribirte!');">
+                    <input type="email" placeholder="Tu correo electrónico" required>
+                    <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container flex-between">
+                <p>© 2026 CUERO & CO. Todos los derechos reservados.</p>
+                <div class="payment-methods">
+                    <i class="fa-brands fa-cc-visa"></i>
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <i class="fa-brands fa-cc-apple-pay"></i>
+                    <i class="fa-brands fa-cc-paypal"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
